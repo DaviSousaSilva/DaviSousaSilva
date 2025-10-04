@@ -82,7 +82,7 @@ Hello! I'm Davi Sousa Silva, a 21-year-old Computer Science student at Universid
 <br/>
 <br/>
 
-### 📊 Estatísticas
+### 📊 Statistics
 
 <p>
   <img 
