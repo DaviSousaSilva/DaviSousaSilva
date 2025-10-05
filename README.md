@@ -90,7 +90,7 @@ Hello! I'm Davi Sousa Silva, a 21-year-old Computer Science student at Universid
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=DaviSousaSilva&show_icons=true&theme=radical&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=DaviSousaSilva&show_icons=true&theme=radical&include_all_commits=true&locale=en" 
   />
 
 <img 
