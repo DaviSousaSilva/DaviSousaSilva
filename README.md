@@ -1,7 +1,7 @@
 # 🎴 Davi Silva
 
 **`Back-End Developer`**
-
+ 
 Hello! I'm Davi Sousa Silva, a 21-year-old Computer Science student at Universidade Paulista (UNIP), based in Goiânia, GO. This space serves as a portfolio for my academic projects and personal explorations in software development. I am passionate about technology and continuously seeking to expand my knowledge and skills.
 
 <div> 
